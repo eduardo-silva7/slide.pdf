@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    color: #00e1ff;
+    margin-bottom: 15px;
+}
+
+input[type="file"] {
+    padding: 10px;
+    background: #222;
+    border: 2px solid #00e1ff;
+    border-radius: 10px;
+    color: white;
+}
+
+#viewer {
+    margin: 20px auto;
+    width: 90%;
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+canvas {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: #00e1ff;
+    border: none;
+    color: #000;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00aacc;
+}
+
+#pageInfo {
+    font-size: 18px;
+    margin: 0 10px;
+}

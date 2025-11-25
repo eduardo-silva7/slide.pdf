@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de Slides PDF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Carregar PDF e Ver Como Slides</h1>
+
+        <input type="file" id="pdfInput" accept="application/pdf">
+
+        <div id="viewer">
+            <canvas id="pdfCanvas"></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn">⬅ Anterior</button>
+            <span id="pageInfo">Página 0 / 0</span>
+            <button id="nextBtn">Próximo ➡</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.12.313/pdf.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
